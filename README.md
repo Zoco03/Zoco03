@@ -8,9 +8,9 @@
 
 ---
 
-# 💻 Tech Stack:
+# Tech Stack:
 
-**Languages**
+**Languages:**
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
@@ -33,7 +33,7 @@
 ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
 ![Uiua](https://img.shields.io/badge/Uiua-00C2FF?style=for-the-badge&logoColor=white)
 
-**AI, Data & Frameworks**
+**AI, Data & Frameworks:**
 ![Agentic AI](https://img.shields.io/badge/Agentic%20AI-10A37F?style=for-the-badge&logo=probot&logoColor=white)
 ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-%23F9A825.svg?style=for-the-badge&logo=googlecolab&logoColor=white)
@@ -49,7 +49,7 @@
 ![Microsoft Word](https://img.shields.io/badge/Microsoft_Word-2B579A?style=for-the-badge&logo=microsoft-word&logoColor=white)
 ![Microsoft PowerPoint](https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=for-the-badge&logo=microsoft-powerpoint&logoColor=white)
 
-**Databases, Hardware & Tools**
+**Databases, Hardware & Tools:**
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
@@ -58,7 +58,7 @@
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 
-**Gaming**
+**Gaming:**
 ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)
 ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white)
 ![Itch.io](https://img.shields.io/badge/Itch-%23FA5C5C.svg?style=for-the-badge&logo=Itch.io&logoColor=white)
@@ -69,10 +69,10 @@
 ![Rockstar Games](https://img.shields.io/badge/Rockstar_Games-FCAF17?style=for-the-badge&logo=rockstargames&logoColor=black)
 ![EA](https://img.shields.io/badge/EA-000000?style=for-the-badge&logo=ea&logoColor=white)
 
-**🏆 Favourite Game**
+**Favourite Game:**
 ![Titanfall 2](https://img.shields.io/badge/Titanfall_2-1B2631?style=for-the-badge&logo=ea&logoColor=FF6600)
 
-**🎮 Games I Play**
+**Games I Play:**
 ![Counter-Strike 2](https://img.shields.io/badge/Counter--Strike_2-F7931E?style=for-the-badge&logo=counterstrike&logoColor=black)
 ![Team Fortress 2](https://img.shields.io/badge/Team_Fortress_2-CF7336?style=for-the-badge&logo=valve&logoColor=white)
 ![Rainbow Six Siege](https://img.shields.io/badge/Rainbow_Six_Siege-111111?style=for-the-badge&logo=ubisoft&logoColor=white)
