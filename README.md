@@ -1,4 +1,24 @@
-# Hi, I'm Harsh 
+<div align="center">
+  <img src="./banner.png" width="100%" alt="Harsh Banner" />
+
+  <br/>
+
+  <!-- Animated Typing Header -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=AI+%26+ML+Student+%7C+Polyglot+Developer;Building+Agentic+AI+%26+Embedded+Hardware;Web+%7C+Apps+%7C+Unreal+Engine+%26+Unity+Game+Dev;Hackathon+Winner+%7C+PC+Esports+%7C+Photography" alt="Typing SVG" />
+  </a>
+
+  <!-- Profile Views & Socials (Update your links here) -->
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=Zoco03&label=PROFILE+VIEWS&color=00f7ff&style=for-the-badge" alt="Profile Views" />
+    <a href="https://linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  </p>
+</div>
+
+---
+
+# Hi, I'm Harsh
 
 - **AI & ML Student** and **Polyglot Developer**
 - Building across **Web, Apps, Games, and Agentic AI Systems**
@@ -8,9 +28,28 @@
 
 ---
 
-# Tech Stack:
+# GitHub Telemetry
 
-**Languages:**
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Zoco03&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=00F7FF" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zoco03&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Zoco03&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=FF6600&currStreakLabel=00F7FF" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Zoco03&bg_color=0D1117&color=00F7FF&line=00F7FF&point=FF6600&area=true&hide_border=true" width="98%" />
+</div>
+
+---
+
+# Tech Stack
+
+<div align="center">
+
+**Languages:**  
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
@@ -32,8 +71,13 @@
 ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
 ![Uiua](https://img.shields.io/badge/Uiua-00C2FF?style=for-the-badge&logoColor=white)
+![Windows CMD](https://img.shields.io/badge/Windows_CMD-4D4D4D?style=for-the-badge&logo=windows-terminal&logoColor=white)
+![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white)
+![Blood](https://img.shields.io/badge/Blood-B30000?style=for-the-badge&logoColor=white)
 
-**AI, Data & Frameworks:**
+<br/>
+
+**AI, Data & Frameworks:**  
 ![Agentic AI](https://img.shields.io/badge/Agentic%20AI-10A37F?style=for-the-badge&logo=probot&logoColor=white)
 ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-%23F9A825.svg?style=for-the-badge&logo=googlecolab&logoColor=white)
@@ -49,7 +93,9 @@
 ![Microsoft Word](https://img.shields.io/badge/Microsoft_Word-2B579A?style=for-the-badge&logo=microsoft-word&logoColor=white)
 ![Microsoft PowerPoint](https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=for-the-badge&logo=microsoft-powerpoint&logoColor=white)
 
-**Databases, Hardware & Tools:**
+<br/>
+
+**Databases, Hardware & Tools:**  
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
@@ -58,7 +104,19 @@
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 
-**Gaming:**
+</div>
+
+---
+
+# Gaming
+
+<details>
+<summary><b>Click to expand Gaming Platforms & Library</b></summary>
+<br/>
+
+<div align="center">
+
+**Platforms & Publishers:**  
 ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)
 ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white)
 ![Itch.io](https://img.shields.io/badge/Itch-%23FA5C5C.svg?style=for-the-badge&logo=Itch.io&logoColor=white)
@@ -69,10 +127,14 @@
 ![Rockstar Games](https://img.shields.io/badge/Rockstar_Games-FCAF17?style=for-the-badge&logo=rockstargames&logoColor=black)
 ![EA](https://img.shields.io/badge/EA-000000?style=for-the-badge&logo=ea&logoColor=white)
 
-**Favourite Game:**
+<br/>
+
+**Favourite Game:**  
 ![Titanfall 2](https://img.shields.io/badge/Titanfall_2-1B2631?style=for-the-badge&logo=ea&logoColor=FF6600)
 
-**Games I Play:**
+<br/>
+
+**Games I Play:**  
 ![Counter-Strike 2](https://img.shields.io/badge/Counter--Strike_2-F7931E?style=for-the-badge&logo=counterstrike&logoColor=black)
 ![Team Fortress 2](https://img.shields.io/badge/Team_Fortress_2-CF7336?style=for-the-badge&logo=valve&logoColor=white)
 ![Rainbow Six Siege](https://img.shields.io/badge/Rainbow_Six_Siege-111111?style=for-the-badge&logo=ubisoft&logoColor=white)
@@ -91,3 +153,11 @@
 ![Cities: Skylines](https://img.shields.io/badge/Cities:_Skylines-00A8E8?style=for-the-badge&logoColor=white)
 ![Phasmophobia](https://img.shields.io/badge/Phasmophobia-1B1B1B?style=for-the-badge&logoColor=white)
 ![KIKI](https://img.shields.io/badge/KIKI-E6004C?style=for-the-badge&logoColor=white)
+
+</div>
+</details>
+
+---
+
+<!-- Animated Footer Wave -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:005F73,100:00F7FF&height=120&section=footer" width="100%" />
