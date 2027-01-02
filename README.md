@@ -40,9 +40,9 @@
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Zoco03&bg_color=0D1117&color=00F7FF&line=00F7FF&point=FF6600&area=true&hide_border=true" width="98%" />
+  <img height="165em" src="https://github-readme-stats-amber-nu-72.vercel.app/api?username=Zoco03&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=00F7FF" />
+  <img height="165em" src="https://github-readme-stats-amber-nu-72.vercel.app/api/top-langs/?username=Zoco03&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF" />
 </div>
-
 ---
 
 # Tech Stack
