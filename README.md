@@ -107,6 +107,12 @@
 ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![IoT](https://img.shields.io/badge/IoT-008080?style=for-the-badge&logoColor=white)
+![IT](https://img.shields.io/badge/IT-0A66C2?style=for-the-badge&logoColor=white)
+![UI/UX Design](https://img.shields.io/badge/UI%2FUX_Design-FF61F6?style=for-the-badge&logoColor=white)
+![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+![Printing](https://img.shields.io/badge/Printing-333333?style=for-the-badge&logoColor=white)
 
 </div>
 
